@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋
+ 
+🌱 I am Zinnia , Computer Science Student  and Currently learning and exploring software development
 
-<!--
-**zin-web/zin-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+## About me
 
-Here are some ideas to get you started:
+I enjoy learning by building small projects and exploring how things work under the hood. Currently focused on improving my understanding of web development and backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+## Skills
+
+- HTML5
+- CSS
+- C
+- PYTHON
+- FLASK
+- MySQL
+
